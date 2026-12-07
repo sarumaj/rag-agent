@@ -48,14 +48,14 @@ def mock_webdriver():
         yield mock
 
 
-@pytest.fixture
+@pytest.fixture(autouse=True)
 def mock_service():
     with patch("scrapers.ix.scraper.Service") as mock:
         mock.return_value = Mock(spec=Service)
         yield mock
 
 
-@pytest.fixture
+@pytest.fixture(autouse=True)
 def mock_chrome_driver_manager():
     with patch("scrapers.ix.scraper.ChromeDriverManager") as mock:
         mock.return_value.install.return_value = "/path/to/chromedriver"
