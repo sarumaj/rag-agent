@@ -47,7 +47,7 @@ loaders  = [
     "unstructured==0.27.39"
 ]
 scraper = [
-    "selenium==4.54.0",
+    "selenium==4.55.0",
     "webdriver_manager==4.1.2"
 ]
 test = [
