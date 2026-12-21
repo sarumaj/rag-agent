@@ -4,6 +4,15 @@ All notable changes to this project are documented in this file. The release bot
 writes each version's section from the commits (Conventional Commits) and the hand-written
 Unreleased section.
 
+## 0.3.5 - 2026-12-21
+
+### Dependencies
+
+- update langchain
+- update dependency tqdm to v4.70.2
+- update langchain
+- update dependency selenium to v4.55.0
+
 ## 0.3.4 - 2026-12-14
 
 ### Dependencies
