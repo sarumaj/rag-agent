@@ -44,7 +44,7 @@ rag-agent-pdf-merge = "rag_agent.utils.merge.__main__:main"
 [project.optional-dependencies]
 loaders  = [
     "pymupdf==2.2",
-    "unstructured==0.27.39"
+    "unstructured==0.27.40"
 ]
 scraper = [
     "selenium==4.55.0",
