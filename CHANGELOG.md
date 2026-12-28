@@ -4,6 +4,15 @@ All notable changes to this project are documented in this file. The release bot
 writes each version's section from the commits (Conventional Commits) and the hand-written
 Unreleased section.
 
+<!-- markdownlint-disable MD013 -->
+
+## 0.3.6 - 2026-12-28
+
+### Dependencies
+
+- update dependency pygments to v2.21.1
+- update dependency unstructured to v0.27.40
+
 ## 0.3.5 - 2026-12-21
 
 ### Dependencies
